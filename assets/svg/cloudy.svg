@@ -1,0 +1,12 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cloudGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+  </defs>
+  <!-- Behind cloud -->
+  <path d="M42 38C42 27.5 50.5 19 61 19C70.1 19 77.7 25.4 79.5 34C86 35 91 40.5 91 47.5C91 55 85 61 77.5 61H42C34.3 61 28 54.7 28 47C28 39.8 33.4 33.9 40.4 33.1C41.4 33 42 33 42 38Z" fill="#CBD5E1" opacity="0.7"/>
+  <!-- Front main cloud -->
+  <path d="M25 45C25 34.5 33.5 26 44 26C53.1 26 60.7 32.4 62.5 41C69 42 74 47.5 74 54.5C74 62 68 68 60.5 68H25C17.3 68 11 61.7 11 54C11 46.8 16.4 40.9 23.4 40.1C24.4 40 25 40 25 45Z" fill="url(#cloudGrad)"/>
+</svg>
